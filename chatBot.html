@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="css/chatBot.css" />
+		<link rel="stylesheet" href="css/sizeChatBot.css" />
+		<title>Offline Chatbot</title>
+	</head>
+	<body>
+		<h2>Chatbot</h2>
+		<main class="main">
+			<div id="chat-container" class="chat-container">
+				<div id="message" class="message"></div>
+				<p id="response" class="response"></p>
+				<div id="input-area" class="input-area">
+					<input
+						type="text"
+						id="user-input"
+						class="user-input"
+						placeholder="Type a message...."
+						onkeypress="handleKeyPress(event)"
+					/>
+					<button class="btn" onclick="sendMessage()">Send</button>
+				</div>
+			</div>
+		</main>
+		<script src="js/chatBot.js"></script>
+	</body>
+</html>
